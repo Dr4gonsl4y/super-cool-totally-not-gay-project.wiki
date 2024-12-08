@@ -1,0 +1,1 @@
+Mostly here to write down any ideas for the project design-wise. Anything we wish to implement in the future.
